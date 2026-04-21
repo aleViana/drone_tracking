@@ -1,0 +1,12 @@
+#Enviroment for the project: drone_environment. Channels and dependencies to run the project.
+name: drone_environment
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.9,<3.12
+  - pip
+  - pip:
+    - djitellopy>=2.5.0
+    - opencv-python>=4.8.0
+    - ultralytics>=8.0.0
